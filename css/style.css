@@ -1,0 +1,72 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.conteneur{       display: flex;                                                     
+       background-color: rgb(51, 203, 223);
+       height: 100vh;
+       width: 600px;
+       margin-left: auto;
+       margin-right: auto;
+
+}
+/* unités:em;rem;%;px;cm */
+
+.conteneur #profil{
+    width: 33.33%;
+    height: 100%;
+    border-width: 0.5px;
+    border-color: brown;
+    background-color: rgb(204, 31, 161);
+
+}
+.conteneur  #profil .image{
+    width: 150px;
+    height: 150px;
+    border-width: 2px;
+    border-color: orange;
+    border-style: solid;
+    border-radius: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    /* margin-top=25px; */
+    margin-bottom: 25px;
+    background-image: url(../IMG_20250827_235010_701.jpg);
+    /* background-repeat: no-repeat; */
+    /* background-position: top; */
+    background-size: contain;
+}
+
+  .contact  .langue .centre{ 
+    /*padding-left:12px;
+    padding-right:12px;
+    padding-top:12px;
+    padding-bottom:12px; */
+    padding:12px;
+
+}
+
+.titre_section_profil{
+    border-style: solid;
+    border-width: 1px;
+    border-color: chocolate;
+    border-radius: 50px;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 16px;
+    padding: 6px;
+    margin-bottom: 15px;
+    
+
+}
+.profil_section_list{
+    list-style: inside;
+}
+.conteneur #presentation .profane {
+    
+
+
+}
+
+    
